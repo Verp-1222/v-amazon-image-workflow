@@ -1,5 +1,8 @@
 # Amazon creative research and image briefs
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-image-workflow)**  
+Created by Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 Amazon creative research and image briefs — Shortlist comparable ASINs by query and document exclusions; compare gallery and A+ modules to populate the brief template with gaps; approve evidence, copy and composition per slot before generating original visuals

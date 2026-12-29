@@ -1,5 +1,8 @@
 # 亚马逊图片工作流
 
+**[V · Verp Skills](https://github.com/Verp-1222/v-amazon-image-workflow)**  
+作者 Verp · *Turn Experience into Intelligence.*
+
 [中文](README.md) · [English](README.en.md)
 
 亚马逊图片工作流 — 按关键词筛选同类 ASIN，记录排除原因；对照主图与 A+ 模块提炼缺口，填入图需模板；逐图确认构图、证据和文案后才生成原创素材
