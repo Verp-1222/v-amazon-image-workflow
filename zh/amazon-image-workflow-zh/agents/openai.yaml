@@ -1,0 +1,4 @@
+interface:
+  display_name: "亚马逊图片工作流"
+  short_description: "按关键词筛选同类 ASIN，记录排除原因"
+  default_prompt: "Use $amazon-image-workflow-zh — 用以下模拟信息演示相关环节，不联网。旅行包平铺图看不出容量"

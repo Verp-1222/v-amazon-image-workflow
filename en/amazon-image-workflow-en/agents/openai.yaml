@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon creative research and image briefs"
+  short_description: "Shortlist comparable ASINs by query and document exclusions"
+  default_prompt: "Use $amazon-image-workflow-en — Demonstrate the relevant step offline with this fictional input. A flat travel bag photo hides capacity"
